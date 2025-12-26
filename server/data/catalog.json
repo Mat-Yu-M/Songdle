@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "version": "1.0.4",
+    "total_tracks": 2,
+    "last_updated": "2025-12-23"
+  },
+  "tracks": {
+    "bc-005": {
+      "id": "bc-005",
+      "title": "Gamushara",
+      "artist": "Miyuna",
+      "context": {
+        "source": "BCo3.mp3",
+        "anime": "Black Clover",
+        "type": "Opening",
+        "release_year": 2018
+      },
+      "tags": ["black clover", "japanese", "shounen"]
+    },
+    "ff-001": {
+      "id": "ff-001",
+      "title": "Inferno",
+      "artist": "Mrs.Green Apple",
+      "context": {
+        "source": "FFo1.mp3",
+        "anime": "Fire Force",
+        "type": "Opening",
+        "release_year": 2020
+      },
+      "tags": ["rock", "fire force"]
+    },
+      "ft-001": {
+      "id": "ft-001",
+      "title": "Snow Fairy",
+      "artist": "FUNKIST",
+      "context": {
+        "source": "FTo1.mp3",
+        "anime":  "Fairy Tail",
+        "type": "Opening",
+        "release_year": 2009
+      },
+      "tags": ["fairy tale", "japanese", "shounen"]
+    },
+      "n-018": {
+      "id": "n-018",
+      "title": "Kara no Kokoro",
+      "artist": "Anly",
+      "context": {
+        "source": "No18.mp3",
+        "anime": "Naruto Shippuden",
+        "type": "Opening",
+        "release_year": 2017
+      },
+      "tags": ["naruto", "japanese", "shounen"]
+    },
+      "dd-01": {
+      "id": "dd-01",
+      "title": "Otonoke",
+      "artist": "Creepy Nuts",
+      "context": {
+        "source": "DDo1.mp3",
+        "anime": "Dandadan",
+        "type": "Opening",
+        "release_year": 2024
+      },
+      "tags": ["dandadan", "japanese", "shounen"]
+    },
+      "dd-02": {
+      "id": "dd-02",
+      "title": "On the Way",
+      "artist": "AiNA THE END",
+      "context": {
+        "source": "DDo2.mp3",
+        "anime": "Dandadan",
+        "type": "Opening",
+        "release_year": 2025
+      },
+      "tags": ["dandadan", "japanese", "shounen"]
+    },
+      "mha-06": {
+      "id": "mha-06",
+      "title": "Polaris",
+      "artist": "Blue Encount",
+      "context": {
+        "source": "MHAo6.mp3",
+        "anime": "My Hero Academia",
+        "type": "Opening",
+        "release_year": 2020
+      },
+      "tags": ["naruto", "japanese", "shounen"]
+    },
+      "e-01": {
+      "id": "e-01",
+      "title": "Cruel Angel's Thesis",
+      "artist": "Yoko Takahashi",
+      "context": {
+        "source": "Eo1.mp3",
+        "anime": "Neon Genesis Evangelion",
+        "type": "Opening",
+        "release_year": 2017
+      },
+      "tags": ["evangelion", "japanese", "shounen"]
+    }
+    
+  }
+}

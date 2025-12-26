@@ -1,0 +1,3 @@
+html, body, #root { height: 100%; }
+
+/* Using Tailwind via CDN, keep any small project-specific rules here */
